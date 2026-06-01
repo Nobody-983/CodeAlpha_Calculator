@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 flex items-center justify-center min-h-screen">
+
+  <!-- Calculator Container -->
+  <div class="w-80 bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl shadow-2xl p-6">
+
+    <!-- Display -->
+    <input
+      id="display"
+      type="text"
+      disabled
+      class="w-full h-20 mb-6 text-right text-3xl px-4 rounded-2xl bg-white/10 text-white placeholder-white outline-none"
+      placeholder="0"
+    />
+
+    <!-- Buttons Grid -->
+    <div class="grid grid-cols-4 gap-3">
+
+      <!-- Row 1 -->
+      <button class="btn">7</button>
+      <button class="btn">8</button>
+      <button class="btn">9</button>
+      <button class="btn op">/</button>
+
+      <!-- Row 2 -->
+      <button class="btn">4</button>
+      <button class="btn">5</button>
+      <button class="btn">6</button>
+      <button class="btn op">*</button>
+
+      <!-- Row 3 -->
+      <button class="btn">1</button>
+      <button class="btn">2</button>
+      <button class="btn">3</button> 
+      <button class="btn op">-</button>
+
+      <!-- Row 4 -->
+      <button class="btn">0</button>
+      <button id="clear" class="clear">C</button>
+      <button class="btn op">+</button>
+
+      <!-- Equal -->
+      <button id="equal" class="equal col-span-4">=</button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

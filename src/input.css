@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+button {
+  @apply h-14 rounded-xl bg-white/10 text-white text-xl font-semibold
+  transition-all duration-200 ease-out;
+}
+
+button:hover {
+  @apply bg-white/20 -translate-y-1 shadow-lg;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.op {
+  @apply bg-blue-500/20 text-blue-300;
+}
+
+.op:hover {
+  @apply bg-blue-500/30 -translate-y-1 shadow-lg;
+}
+
+.clear {
+  @apply h-14 rounded-xl bg-red-500/20 text-red-300 font-semibold
+  transition-all duration-200 ease-out;
+}
+
+.clear:hover {
+  @apply bg-red-500/30 -translate-y-1 shadow-lg;
+}
+
+.equal {
+  @apply h-14 rounded-xl bg-green-500/30 text-green-300 text-2xl font-bold
+  transition-all duration-200 ease-out;
+}
+
+.equal:hover {
+  @apply bg-green-500/40 -translate-y-1 shadow-xl;
+}
+
+.equal:active {
+  transform: scale(0.95);
+}
